@@ -1,0 +1,1 @@
+simpletest.o: simpletest.c
